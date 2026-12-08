@@ -7,12 +7,6 @@ library = connect(
     password=password,
     database="LIBRARY"
 )
-library = connect(
-    host= "localhost",
-    user= "root",
-    password= password,
-    database= "LIBRARY"
-)
 cursor = library.cursor()
 
 def display_all():
@@ -24,6 +18,7 @@ def display_all():
     print(f"{len(results)} matches found")
     print("ID |  BOOK NAME"+(" "*35)+" |  GENRE")
     print("-" * 80)
+    
     for result in results :
 
         for i in (0,1,2):
@@ -45,7 +40,6 @@ def availability(book_id):
     if result:
         return result[0]
     return "NOT FOUND"
-
 
 def search():
     Book_ID = int(input("Enter the book id of the book you want to borrow: "))
@@ -148,9 +142,6 @@ def search_by_genre():
 
     print("ID |  BOOK NAME")
     print("-" * 56)
-
-
-
 
     for i in books:
 
