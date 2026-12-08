@@ -1,34 +1,40 @@
 ## Title
-Library Management System
+
+# Library Management System
 
 ## Objective
-The objective of this project is to develop a simple library management system that allows a user to manage books . The system provides library operations such as adding books, issuing books, returning books , and searching for books , as well as categorization using different genres.
+
+The objective of this project is to develop a simple Library Management System that allows users to manage books efficiently. The system provides various library operations such as adding books, issuing books, returning books, and searching for books. It also supports categorization and filtering of books based on different genres.
 
 ## Problem Description
-Managing library books manually can be time-consuming and errors can happen. This project aims to simplify these 
-operations by providing a interpreter based interface where users can interact with a library 
-collection built using MySQL and perform common library tasks in Python.
+
+Managing library books manually can be time-consuming and may lead to errors. This project aims to simplify these operations by providing a terminal-based interface where users can interact with a library collection stored in a MySQL database and perform common library tasks using Python.
 
 ## Features
-- Displaying all available books
-- Search for a book (even without the full title)
+
+- Display all available books
+- Search for books even without entering the complete title
 - Borrow books from the library
 - Add new books to the library
-- Return an issued book
+- Return issued books
 - Check whether a book is available or already issued
-- Categorization and searching of books by their respective genres 
+- Categorize and search books based on their respective genres
 
 ## Technologies Used
+
 - Python 3
-- Terminal Based Interface
 - MySQL
+- mysql-connector-python
 
 ## Expected Outcome
+
 The project demonstrates the implementation of Python concepts such as:
+
 - User-defined functions
 - Loops
 - Conditional statements
 - User input handling
-- Database management
+- Database management and SQL operations
+- Connecting Python applications with MySQL databases
 
-It provides a simple and interactive way to manage a library through the terminal.
+It provides a simple and interactive way to manage a library system through the terminal while demonstrating the integration of Python with a relational database.
