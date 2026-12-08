@@ -1,8 +1,16 @@
 from mysql.connector import *
+password = input("Enter MySQL password: ")
+
+library = connect(
+    host="localhost",
+    user="root",
+    password=password,
+    database="LIBRARY"
+)
 library = connect(
     host= "localhost",
     user= "root",
-    password= "Satyam_0710",
+    password= password,
     database= "LIBRARY"
 )
 cursor = library.cursor()
@@ -176,16 +184,3 @@ def match():
             print("")  
         return
     print("No matches found.")
-
-
-
-
-
-# a = list(map(str.strip, input("Enter genre : ").upper().split(",")))
-# b = list(map(str.strip, input("Enter books : ").upper().split(",")))
-# query ='''UPDATE BOOKS  
-#     SET GENRE = %s,BOOK_NAME = %s WHERE book_id = %s '''
-# for i in range(1,len(a)+1):
-#     cursor.execute(query,(a[i-1],b[i-1],i))
-# library.commit()
-# print("worked")   
